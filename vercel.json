@@ -1,0 +1,10 @@
+{
+  "rewrites": [
+    { "source": "/leads",           "destination": "/api/index" },
+    { "source": "/leads/:path*",    "destination": "/api/index" },
+    { "source": "/followups/:path*","destination": "/api/index" }
+  ],
+  "buildCommand": "vite build",
+  "outputDirectory": "dist",
+  "framework": "vite"
+}
